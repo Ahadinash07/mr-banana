@@ -1,26 +1,53 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-instrument), system-ui, sans-serif;
+  --font-display: var(--font-red-hat-display), system-ui, sans-serif;
+  --font-mono: var(--font-red-hat-mono), ui-monospace, monospace;
+
+  --color-plum: #55286f;
+  --color-plum-deep: #3d0e57;
+  --color-gold: #fdbb24;
+  --color-gold-ink: #271900;
+  --color-ink: #1e1a1f;
+  --color-body: #4c444f;
+  --color-hint: #7e7480;
+  --color-line: #cfc3d0;
+  --color-blush: #fff7fc;
+  --color-mist: #faf1f8;
+  --color-lilac: #f4ebf2;
+  --color-orchid: #ebdfec;
+  --color-petal: #fcebff;
+  --color-leaf: #1b6d24;
+  --color-leaf-ink: #003909;
+  --color-mint: #a0f399;
+  --color-sand: #ffdea5;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 81px;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-instrument), system-ui, sans-serif;
+  color: #1e1a1f;
+  background: #ffffff;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.msym {
+  font-family: "Material Symbols Outlined";
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 16px;
+  width: 16px;
+  height: 16px;
+  overflow: hidden;
+  white-space: nowrap;
+  display: inline-block;
+  flex-shrink: 0;
+  -webkit-font-feature-settings: "liga";
+  font-feature-settings: "liga";
 }
